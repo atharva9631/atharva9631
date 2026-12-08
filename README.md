@@ -5,10 +5,10 @@
 > ~2.5 years building and operating enterprise data pipelines: migration, automation, and data quality at scale.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-atharva-gokhare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-gokhare)
-[![GCP Certified](https://img.shields.io/badge/Google%20Cloud-Certified-4285F4?style=flat-square&logo=googleremote&logoColor=white)](https://cloud.google.com/learn/certification)
+[![GCP Certified](https://img.shields.io/badge/Google%20Cloud-Certified-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://cloud.google.com/learn/certification)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Airflow](https://img.shields.io/badge/Apache%20Airflow-017C24?style=flat-square&logo=apacheairflow&logoColor=white)](https://airflow.apache.org/)
-[![SQL](https://img.shields.io/badge/SQL-BigQuery-5C6BC0?style=flat-square&logo=microsoftsqlserver&logoColor=white)](https://cloud.google.com/bigquery)
+[![BigQuery](https://img.shields.io/badge/SQL-BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://cloud.google.com/bigquery)
 
 ---
 
