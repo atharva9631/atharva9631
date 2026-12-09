@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atharva Gokhare — Data Engineer</title>
+  <meta name="description" content="Data Engineer specializing in GCP, BigQuery, Airflow, and enterprise data pipeline modernization. Available immediately.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="top">
+    <a class="nav__logo" href="#top">ATHARVA<span class="nav__logo-dot">.</span>GOKHARE</a>
+    <nav class="nav__links">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav__cta">Hire me →</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menu">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__badge">✦ Data Engineer · Available immediately</div>
+    <h1 class="hero__title">
+      <span>ATHARVA</span>
+      <span>GOKHARE</span>
+      <span class="hero__title-accent">MOVES THE DATA</span>
+      <span>AT&nbsp;SCALE</span>
+    </h1>
+    <p class="hero__sub">
+      Enterprise data pipelines on GCP · BigQuery · Airflow · Databricks.
+      Migrated <strong>350+ tables</strong> and a <strong>6–7 PB</strong> warehouse
+      at Verizon. Automation over manual: metadata-driven DAG generation,
+      one-click CI/CD, failure reporting that cut detection time <strong>~80%</strong>.
+    </p>
+    <div class="hero__clients">
+      <span>VERIZON</span><i>·</i><span>DATABRICKS</span><i>·</i><span>GOOGLE CLOUD</span><i>·</i><span>APACHE AIRFLOW</span>
+    </div>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#work">See the work ↓</a>
+      <a class="btn btn--ghost" href="mailto:atharva.gokhare44@gmail.com">Get in touch</a>
+    </div>
+    <div class="hero__scroll">SCROLL ↓</div>
+  </section>
+
+  <!-- PHILOSOPHY BAND -->
+  <section class="band">
+    <p class="band__text">DATA ENGINEERING,<br>MADE <span class="accent">RELIABLE</span>.<br><br>
+    Pipelines should run themselves,<br>fail loudly, and ship in one click.</p>
+  </section>
+
+  <!-- WORK / EXPERIENCE -->
+  <section class="section" id="work">
+    <div class="section__head">
+      <span class="kicker">01 — Experience</span>
+      <h2>WHERE I'VE<br>MADE IMPACT</h2>
+    </div>
+
+    <article class="job">
+      <div class="job__top">
+        <h3 class="job__title">DATA ENGINEER<br>ONIX – DATAMETICA BIRDS</h3>
+        <div class="job__meta">
+          <span>Client: VERIZON</span>
+          <span>Pune, India · Sep 2024 – Present</span>
+        </div>
+      </div>
+      <p class="job__intro">
+        Primary engineer on a 3–4 person pod inside Verizon's ~6–7 PB enterprise data warehouse
+        modernization (200+ engineers, 30+ user groups) — owning metadata design, DAG creation,
+        and final user-group sign-off.
+      </p>
+      <ul class="job__points">
+        <li>Delivered <strong>350+ automated BigQuery↔Teradata pipelines</strong> (Teradata NOS + Parquet), one per table.</li>
+        <li>Built a <strong>metadata-driven Airflow DAG generator</strong> in Python — reads table metadata, writes framework JSON to GCS, emits one DAG per table. No more manual pipeline coding.</li>
+        <li>Engineered a <strong>Parquet historical-data load framework</strong>, replacing ad-hoc manual migrations across the whole legacy scope.</li>
+        <li>Designed <strong>SCD Types 1–6 schemas</strong> in BigQuery, resolving UTC→EST timestamp and type discrepancies with automated validation checks.</li>
+        <li>Cut failure detection time by <strong>~80%</strong> with a reusable DAG failure-reporting utility (configurable per user group) across ~500–800 tagged DAGs.</li>
+        <li>Built a synthetic-data utility that lifted dev efficiency <strong>~30%</strong> by automating ELT unit testing across pipeline releases.</li>
+        <li>Owned client-facing delivery: requirements, US-hours production cutovers, live go-lives with real-time fixes, Git + Jenkins CI/CD.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section__head">
+      <span class="kicker">02 — Projects</span>
+      <h2>BUILT,<br>SHIPPED,<br>RUNNING</h2>
+    </div>
+
+    <article class="project">
+      <div class="project__num">P.01</div>
+      <div class="project__body">
+        <h3>CI/CD PIPELINE AUTOMATION UTILITY</h3>
+        <p class="project__stack">Python · JSON · GCS · BigQuery · Airflow · Git · Jenkins</p>
+        <p>
+          Replaced a manual release process run by a 7–8 person team (~10 files per person per day)
+          with a <strong>one-click deployment</strong> for BigQuery SQL and Airflow DAGs in a Fraud
+          Analytics environment. Legacy SSIS SQL mapped to BigQuery SQL, deployments linked to Jira
+          tickets and GCS paths via a hybrid mapping engine, auto-generated Jira bulk-update CSVs.
+        </p>
+        <a class="project__link" href="https://github.com/atharva9631" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project__num">P.02</div>
+      <div class="project__body">
+        <h3>FMCG RETAIL ACQUISITION LAKEHOUSE</h3>
+        <p class="project__stack">Python · SQL · Amazon S3 · Spark · PySpark · Databricks · Medallion · Genie</p>
+        <p>
+          End-to-end ETL on Databricks for an FMCG acquisition: consolidated data from both companies
+          into a unified lakehouse. Bronze → Silver → Gold Medallion layers over S3, reporting-ready
+          Gold layer behind a BI dashboard with natural-language querying via Databricks Genie.
+          Full orchestration: scheduled jobs, failure alerts, automated run reporting.
+        </p>
+        <a class="project__link" href="https://github.com/atharva9631/FMCG-Retail-Acquisition-Lakehouse" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project__num">P.03</div>
+      <div class="project__body">
+        <h3>E-COMMERCE LAKEHOUSE</h3>
+        <p class="project__stack">Databricks · Apache Spark · PySpark · Medallion · SQL · Genie</p>
+        <p>
+          Ingested raw e-commerce transaction data into Databricks and built Bronze, Silver, and Gold
+          Medallion layers with PySpark transformations. Delivered a reporting-ready analytics layer
+          with hands-on ad-hoc exploration through the Databricks UI and Genie.
+        </p>
+        <a class="project__link" href="https://github.com/atharva9631/E-Commerce-Lakehouse-Pipeline" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--alt" id="skills">
+    <div class="section__head">
+      <span class="kicker">03 — Toolbox</span>
+      <h2>WHAT I<br>WORK WITH</h2>
+    </div>
+
+    <div class="skills">
+      <div class="skills__group">
+        <h4>Languages</h4>
+        <div class="chips">
+          <span>Python</span><span>SQL</span><span>PySpark</span>
+        </div>
+      </div>
+      <div class="skills__group">
+        <h4>Cloud &amp; Data</h4>
+        <div class="chips">
+          <span>BigQuery</span><span>GCP</span><span>Cloud Run</span><span>Dataproc</span>
+          <span>GCS</span><span>Amazon S3</span><span>Teradata (NOS)</span>
+          <span>Apache Airflow</span><span>Apache Spark</span><span>Databricks</span>
+          <span>Parquet</span><span>ETL/ELT</span><span>CDC</span>
+          <span>SCD 1–6</span><span>Medallion Architecture</span>
+          <span>Data Validation</span><span>Warehouse Migration</span>
+        </div>
+      </div>
+      <div class="skills__group">
+        <h4>Tools &amp; DevOps</h4>
+        <div class="chips">
+          <span>Git</span><span>Jenkins</span><span>CI/CD</span><span>Jira</span>
+          <span>Genie</span><span>Claude</span><span>GitHub Copilot</span>
+        </div>
+      </div>
+      <div class="skills__group">
+        <h4>Certifications</h4>
+        <div class="chips chips--cert">
+          <span>Google Professional Cloud Database Engineer</span>
+          <span>Google Certified Associate Data Practitioner</span>
+          <span>GCP Skill Badges — Vertex AI Search · BigQuery ML · Prompt Design · Cloud Security · Gen AI Evaluation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION + NUMBERS -->
+  <section class="section" id="about">
+    <div class="section__head">
+      <span class="kicker">04 — Background</span>
+      <h2>THE NUMBERS<br>BEHIND IT</h2>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="stat__num">350+</span><span class="stat__label">pipelines delivered</span></div>
+      <div class="stat"><span class="stat__num">6–7 PB</span><span class="stat__label">warehouse in scope</span></div>
+      <div class="stat"><span class="stat__num">~80%</span><span class="stat__label">faster failure detection</span></div>
+      <div class="stat"><span class="stat__num">1 click</span><span class="stat__label">releases, not 7–8 people</span></div>
+    </div>
+
+    <div class="edu">
+      <h3>B.E. COMPUTER SCIENCE</h3>
+      <p class="edu__meta">AISSMS College of Engineering, Pune · Graduated May 2024 · CGPA 8.475/10</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer class="contact" id="contact">
+    <span class="kicker">05 — Contact</span>
+    <a class="contact__email" href="mailto:atharva.gokhare44@gmail.com">
+      LET'S TALK DATA<br><span class="contact__email-sub">atharva.gokhare44@gmail.com</span>
+    </a>
+    <div class="contact__links">
+      <a href="https://github.com/atharva9631" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/atharvagokhare" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="tel:+917567441075">+91 75674 41075</a>
+    </div>
+    <p class="contact__note">Pune, India · Open to relocate · Available immediately</p>
+    <div class="contact__foot">
+      <span>© 2026 Atharva Gokhare</span>
+      <span class="contact__heart">♥</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
