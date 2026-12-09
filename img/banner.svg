@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Atharva Gokhare — Cloud Data Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0a0f18"/>
+      <stop offset="1" stop-color="#04141a"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="clip"><rect x="0" y="0" width="1200" height="360" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+
+    <!-- faint flowing grid lines, right side -->
+    <g stroke="#1f6f68" stroke-opacity="0.18" stroke-width="1">
+      <line x1="520" y1="70"  x2="1180" y2="70"/>
+      <line x1="520" y1="120" x2="1180" y2="120"/>
+      <line x1="520" y1="240" x2="1180" y2="240"/>
+      <line x1="520" y1="290" x2="1180" y2="290"/>
+    </g>
+    <!-- accent glow behind pipeline -->
+    <ellipse cx="840" cy="180" rx="360" ry="150" fill="url(#glow)" opacity="0.5"/>
+
+    <!-- ===== LEFT: identity ===== -->
+    <circle cx="112" cy="180" r="56" fill="#0b1220" stroke="url(#teal)" stroke-width="3"/>
+    <text x="112" y="196" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="40" font-weight="700" fill="#2dd4bf">AG</text>
+
+    <text x="200" y="150" font-family="'Segoe UI', system-ui, sans-serif" font-size="46" font-weight="700" fill="#e6edf3">Atharva Gokhare</text>
+    <text x="202" y="192" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="600" fill="#2dd4bf">Cloud Data Engineer</text>
+    <text x="202" y="224" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#8b949e">GCP · BigQuery · Airflow · PySpark · Databricks</text>
+
+    <g>
+      <rect x="202" y="246" width="252" height="30" rx="15" fill="#0e2a30" stroke="#1f6f68" stroke-width="1"/>
+      <text x="328" y="266" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="14" letter-spacing="1" fill="#5eead4">2.2 YRS  ·  GCP CERTIFIED</text>
+    </g>
+
+    <!-- ===== RIGHT: medallion pipeline ===== -->
+    <text x="560" y="98" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="15" letter-spacing="2" fill="#8b949e">END-TO-END  MEDALLION  LAKEHOUSE</text>
+
+    <g>
+      <!-- connector -->
+      <line x1="660" y1="180" x2="1120" y2="180" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="6 8">
+        <animate attributeName="stroke-dashoffset" from="56" to="0" dur="1.6s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- S3 / Ingest -->
+      <g filter="url(#soft)">
+        <rect x="560" y="148" width="110" height="64" rx="14" fill="#12323a" stroke="#48687a" stroke-width="2"/>
+      </g>
+      <text x="615" y="188" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="18" font-weight="700" fill="#9fb3c8">S3</text>
+
+      <!-- Bronze -->
+      <g filter="url(#soft)">
+        <rect x="710" y="148" width="110" height="64" rx="14" fill="#2a1c0f" stroke="#cd7f32" stroke-width="2"/>
+      </g>
+      <text x="765" y="188" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#cd7f32">BRONZE</text>
+
+      <!-- Silver -->
+      <g filter="url(#soft)">
+        <rect x="860" y="148" width="110" height="64" rx="14" fill="#1a212b" stroke="#94a3b8" stroke-width="2"/>
+      </g>
+      <text x="915" y="188" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#c3ccd8">SILVER</text>
+
+      <!-- Gold -->
+      <g filter="url(#soft)">
+        <rect x="1010" y="148" width="110" height="64" rx="14" fill="#2a2408" stroke="#f5c518" stroke-width="2.5"/>
+      </g>
+      <text x="1065" y="188" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#f5c518">GOLD</text>
+
+      <!-- flowing data dots -->
+      <circle r="5" fill="#2dd4bf">
+        <animate attributeName="cx" from="660" to="1120" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="cy" from="180" to="180" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#38bdf8">
+        <animate attributeName="cx" from="660" to="1120" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- caption -->
+      <text x="560" y="250" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="14" fill="#5b6b7b">Ingest → transform → gate → BI-ready marts</text>
+    </g>
+
+    <!-- bottom-left small note -->
+    <text x="200" y="300" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#4b5662">migration · automation · data quality at scale</text>
+  </g>
+</svg>

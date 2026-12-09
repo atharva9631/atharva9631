@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="GitHub stats card">
+  <defs>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1421"/>
+      <stop offset="1" stop-color="#0a0f18"/>
+    </linearGradient>
+    <linearGradient id="tilebg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1826"/>
+      <stop offset="1" stop-color="#0b121d"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="198" rx="18" fill="url(#cardbg)" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="34" y="46" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="18" font-weight="700" fill="#e6edf3">GitHub</text>
+  <text x="34" y="68" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#8b949e">@atharva9631  ·  public footprint</text>
+
+  <!-- Tile 1: Repositories -->
+  <g>
+    <rect x="34"  y="92" width="120" height="86" rx="14" fill="url(#tilebg)" stroke="#1f6f68" stroke-width="1.5"/>
+    <text x="94"  y="140" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="30" font-weight="700" fill="#2dd4bf">11</text>
+    <text x="94"  y="166" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12" letter-spacing="1" fill="#8b949e">REPOSITORIES</text>
+  </g>
+
+  <!-- Tile 2: Followers -->
+  <g>
+    <rect x="174" y="92" width="120" height="86" rx="14" fill="url(#tilebg)" stroke="#1f6f68" stroke-width="1.5"/>
+    <text x="234" y="140" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="30" font-weight="700" fill="#38bdf8">3</text>
+    <text x="234" y="166" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12" letter-spacing="1" fill="#8b949e">FOLLOWERS</text>
+  </g>
+
+  <!-- Tile 3: Gists -->
+  <g>
+    <rect x="314" y="92" width="120" height="86" rx="14" fill="url(#tilebg)" stroke="#1f6f68" stroke-width="1.5"/>
+    <text x="374" y="140" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="30" font-weight="700" fill="#a78bfa">0</text>
+    <text x="374" y="166" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12" letter-spacing="1" fill="#8b949e">GISTS</text>
+  </g>
+
+  <!-- Right block: focus area text -->
+  <g>
+    <rect x="470" y="92" width="376" height="86" rx="14" fill="url(#tilebg)" stroke="#1f2937" stroke-width="1.5"/>
+    <text x="494" y="128" font-family="system-ui, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Focus</text>
+    <text x="494" y="152" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#5eead4">Medallion lakehouses · Teradata → BigQuery</text>
+    <text x="494" y="172" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#8b949e">migration · airflow · PySpark · data quality</text>
+  </g>
+</svg>
