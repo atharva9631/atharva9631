@@ -2,7 +2,7 @@
 
 **Cloud Data Engineer** — GCP · BigQuery · Apache Airflow · PySpark · Databricks
 
-> ~2.5 years building and operating enterprise data pipelines: migration, automation, and data quality at scale.
+> 2 years, 2 months of building and operating enterprise data pipelines: migration, automation, and data quality at scale.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-atharva-gokhare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-gokhare)
 [![GCP Certified](https://img.shields.io/badge/Google%20Cloud-Certified-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://cloud.google.com/learn/certification)
