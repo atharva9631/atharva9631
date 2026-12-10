@@ -4,117 +4,127 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Atharva Gokhare — Data Engineer</title>
-  <meta name="description" content="Data Engineer specializing in GCP, BigQuery, Airflow, and enterprise data pipeline modernization. Available immediately.">
+  <meta name="description" content="Data Engineer with 2+ years of experience — GCP, BigQuery, Airflow, and enterprise warehouse modernization (Teradata→BigQuery, 6–7 PB). Available now.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <div class="fx" aria-hidden="true"></div>
+
   <!-- NAV -->
   <header class="nav" id="top">
-    <a class="nav__logo" href="#top"><span class="mono">//</span> atharva.gokhare</a>
+    <a class="nav__logo mono" href="#top"><span class="caret">▮</span> atharva.gokhare</a>
     <nav class="nav__links">
       <a href="#work">experience</a>
       <a href="#projects">projects</a>
-      <a href="#skills">stack</a>
-      <a href="#contact" class="nav__cta">hire&nbsp;me</a>
+      <a href="#stack">stack</a>
+      <a href="#contact" class="nav__cta">hire_me</a>
     </nav>
     <button class="nav__burger" id="burger" aria-label="Menu">☰</button>
   </header>
 
+  <aside class="rail mono" aria-hidden="true">DATA ENGINEER · 2+ YRS · PUNE → WORLDWIDE</aside>
+
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__grid"></div>
-    <p class="hero__kicker mono">///--- data engineer ---///</p>
+    <p class="hero__kicker mono">/// data.engineer — 2+ yrs ///</p>
     <h1 class="hero__title">
-      <span>ATHARVA</span>
-      <span class="hero__title-accent">GOKHARE</span>
+      <span class="t1">ATHARVA</span>
+      <span class="t2">GOKHARE</span>
     </h1>
     <p class="hero__sub">
-      I move enterprise data at scale — <strong>350+ pipelines</strong> and a
-      <strong>6–7 PB warehouse</strong> inside Verizon's Teradata→BigQuery modernization.
-      Metadata-driven DAG generation, one-click CI/CD, failure detection cut by
-      <strong>~80%</strong>. Available immediately.
+      I move enterprise data at scale — <strong>Verizon's 6–7 PB Teradata→BigQuery
+      modernization</strong>, <strong>350+ automated pipelines</strong>, and a CI/CD utility
+      that replaced a 7–8 person release team with one click. Failure detection cut by
+      <strong>~80%</strong>. Available now.
     </p>
 
-    <div class="terminal" aria-label="code panel">
+    <div class="terminal" aria-label="terminal panel">
       <div class="terminal__bar">
         <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
-        <span class="terminal__title mono">atharva@pipeline:~$</span>
+        <span class="terminal__title mono">atharva@matrix:~/pipelines</span>
       </div>
       <div class="terminal__body mono" id="codeDump">
-        <span class="line"><span class="l-prompt">$</span> airflow dags create --from-metadata --tables 350+</span>
-        <span class="line"><span class="l-fg">#</span> bigquery→teradata · NOS · parquet · SCD 1–6</span>
-        <span class="line"><span class="l-out">✓</span> dag_generator: 800/800 DAGs built in 42m</span>
-        <span class="line"><span class="l-out">✓</span> failure_report: detection time -80% <span class="l-hi">[~500–800 dags]</span></span>
-        <span class="line"><span class="l-out">✓</span> cicd: 7–8 people, 10 files/day → 1 click</span>
-        <span class="line"><span class="l-prompt">$</span> databricks run --bronze --silver --gold <span class="l-hi">[medallion]</span></span>
-        <span class="line"><span class="l-out">✓</span> genie: "show top churn segments" → <span class="l-out2">insight ready</span></span>
-        <span class="line"><span class="l-prompt">$</span> status: <span class="l-hi">open to relocate · immediate joiner</span><span class="cursor"></span></span>
+        <span class="line"><span class="l-prompt">$</span> whoami <span class="l-fg">→</span> <span class="l-hi">atharva.gokhare · data engineer · 2+ yrs</span></span>
+        <span class="line"><span class="l-fg">#</span> teradata → bigquery · 6–7 pb · scd 1–6 · nos/parquet</span>
+        <span class="line"><span class="l-out">✓</span> 350+ pipelines · dag_generator: 800/800 dags in 42m</span>
+        <span class="line"><span class="l-out">✓</span> failure_report: detection −80% <span class="l-amber">[~500–800 dags]</span></span>
+        <span class="line"><span class="l-out">✓</span> cicd: 7–8 people, 10 files/day <span class="l-fg">→</span> <span class="l-hi">1 click</span></span>
+        <span class="line"><span class="l-out">✓</span> genie: "top churn segments" <span class="l-fg">→</span> <span class="l-out2">insight ready</span></span>
+        <span class="line"><span class="l-prompt">$</span> status: <span class="l-hi">open to relocate · available now</span><span class="cursor"></span></span>
       </div>
-    </div>
-
-    <div class="hero__clients mono">
-      VERIZON <i>·</i> GOOGLE CLOUD <i>·</i> DATABRICKS <i>·</i> APACHE AIRFLOW <i>·</i> PYSPARK
     </div>
 
     <div class="hero__actions">
       <a class="btn btn--primary" href="#work">view the work ↓</a>
+      <a class="btn btn--ghost" href="Atharva_Gokhare_Resume.pdf" download>download resume ↓</a>
       <a class="btn btn--ghost" href="mailto:atharva.gokhare44@gmail.com">get in touch</a>
     </div>
   </section>
 
+  <!-- SKILLS MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track mono">
+      <span>python ▚ bigquery ▚ apache airflow ▚ dataproc ▚ gcp ▚ gcs ▚ apache spark ▚ pyspark ▚ teradata nos ▚ parquet ▚ scd 1–6 ▚ medallion ▚ genie ▚ jenkins ▚ ci/cd ▚ jira ▚&nbsp;</span>
+      <span>python ▚ bigquery ▚ apache airflow ▚ dataproc ▚ gcp ▚ gcs ▚ apache spark ▚ pyspark ▚ teradata nos ▚ parquet ▚ scd 1–6 ▚ medallion ▚ genie ▚ jenkins ▚ ci/cd ▚ jira ▚&nbsp;</span>
+    </div>
+  </div>
+
   <!-- EXPERIENCE -->
   <section class="section" id="work">
-    <p class="section__kicker mono">///--- 01 / experience ---///</p>
+    <p class="section__kicker mono">///--- 01 · experience ---///</p>
     <h2 class="section__title">WHERE I'VE<br>MADE IMPACT</h2>
 
     <article class="job reveal">
-      <div class="job__top">
-        <div>
-          <h3 class="job__title">Data Engineer<br><span class="job__company">Onix – Datametica Birds</span></h3>
-          <p class="job__client mono">client: Verizon · EDW modernization program</p>
+      <span class="job__num mono">[01]</span>
+      <div class="job__body">
+        <div class="job__top">
+          <div>
+            <h3 class="job__title">Data Engineer</h3>
+            <p class="job__company">Onix – Datametica Birds</p>
+            <p class="job__client mono">client: Verizon · EDW modernization program · 3–4 person pod</p>
+          </div>
+          <div class="job__meta mono"><span>Pune · Sep 2024 — Oct 2026</span></div>
         </div>
-        <div class="job__meta mono">
-          <span>Pune, India</span>
-          <span>Sep 2024 — Oct 2026</span>
-        </div>
+        <p class="job__intro">
+          Primary engineer on a 3–4 person pod inside Verizon's <strong>~6–7 PB EDW modernization</strong>
+          (200+ engineers, 30+ user groups) — owning metadata design, DAG creation, and final
+          user-group sign-off.
+        </p>
+        <ul class="job__points">
+          <li>Delivered <strong>350+ automated BigQuery→Teradata reverse-migration pipelines</strong> — one per table, written with Teradata NOS and Parquet.</li>
+          <li>Built a <strong>metadata-driven Airflow DAG generator</strong> in Python — reads source/target table details from a metadata table, writes framework JSON configs to GCS, and dynamically generates one DAG per table. No more manual pipeline coding.</li>
+          <li>Engineered a <strong>Parquet-based historical data load framework</strong>, replacing manual ad-hoc Teradata→BigQuery migrations across the whole legacy scope.</li>
+          <li>Built <strong>scalable ELT pipelines</strong> with Apache Airflow DAGs and Cloud Run Functions to orchestrate legacy enterprise data onto GCP.</li>
+          <li>Designed <strong>SCD Types 1–6 schemas</strong> in BigQuery, resolving UTC→EST timestamp and type discrepancies with automated validation checks on migrated datasets.</li>
+          <li>Cut failure detection time by <strong>~80%</strong> with a reusable DAG failure-reporting utility — email pass/fail counts, failed stage and root cause, configurable per user group and project space, across ~500–800 tagged DAGs.</li>
+          <li>Lifted developer efficiency <strong>~30%</strong> with a synthetic-data generation utility automating ELT unit tests across pipeline releases.</li>
+          <li>Owned client-facing delivery &amp; CI/CD: requirements, US-hours production cutovers, live go-lives with real-time fixes, Git + Jenkins deployments.</li>
+        </ul>
       </div>
-      <p class="job__intro">
-        Primary engineer on a 3–4 person pod inside Verizon's ~6–7 PB enterprise data warehouse
-        modernization (200+ engineers, 30+ user groups) — owning metadata design, DAG creation,
-        and final user-group sign-off.
-      </p>
-      <ul class="job__points">
-        <li>Delivered <strong>350+ automated BigQuery→Teradata reverse-migration pipelines</strong> (one per table, Teradata NOS + Parquet).</li>
-        <li>Built a <strong>metadata-driven Airflow DAG generator</strong> in Python — reads source/target metadata, writes framework JSON to GCS, emits one DAG per table. No more manual pipeline coding.</li>
-        <li>Engineered a <strong>Parquet historical-data load framework</strong>, replacing ad-hoc manual migrations across the whole legacy scope.</li>
-        <li>Designed <strong>SCD Types 1–6 schemas</strong> in BigQuery, resolving UTC→EST timestamp and type discrepancies with automated validation checks.</li>
-        <li>Cut failure detection time by <strong>~80%</strong> with a reusable DAG failure-reporting utility — email pass/fail counts, failed stage and root cause, configurable per user group, across ~500–800 tagged DAGs.</li>
-        <li>Lifted dev efficiency <strong>~30%</strong> with a synthetic-data generation utility automating ELT unit tests across pipeline releases.</li>
-        <li>Owned client-facing delivery: requirements, US-hours production cutovers, live go-lives with real-time fixes, Git + Jenkins CI/CD.</li>
-      </ul>
     </article>
   </section>
 
   <!-- PROJECTS -->
-  <section class="section section--tint" id="projects">
-    <p class="section__kicker mono">///--- 02 / projects ---///</p>
+  <section class="section" id="projects">
+    <p class="section__kicker mono">///--- 02 · projects ---///</p>
     <h2 class="section__title">BUILT, SHIPPED,<br>RUNNING</h2>
 
     <article class="project reveal">
       <span class="project__num mono">[P.01]</span>
       <div class="project__body">
         <h3>CI/CD Pipeline Automation Utility</h3>
-        <p class="project__stack mono">python · json · gcs · bigquery · airflow · git · jenkins</p>
+        <p class="project__stack mono">python · json · gcs · bigquery · apache airflow · git · jenkins</p>
         <p>
-          Replaced a manual release process run by a 7–8 person team (~10 files per person per day)
-          with a <strong>one-click deployment</strong> for BigQuery SQL and Airflow DAGs in a Fraud
-          Analytics environment. Mapped legacy SSIS SQL to BigQuery SQL, linked deployments to Jira
-          tickets and GCS paths via a hybrid mapping engine, and auto-generated Jira bulk-update CSVs
-          and JSON deployment payloads.
+          Built and deployed a solo CI/CD utility that replaced a manual release process run by a
+          7–8 person team (~10 files per person per day) with a <strong>one-click deployment</strong>
+          for BigQuery SQL and Airflow DAGs in a Fraud Analytics environment. Mapped legacy SSIS SQL
+          to BigQuery SQL, linked deployments to Jira tickets and GCS paths through a hybrid mapping
+          engine, and auto-generated Jira bulk-update CSVs and JSON deployment payloads.
         </p>
         <a class="project__link mono" href="https://github.com/atharva9631" target="_blank" rel="noopener">view on github ↗</a>
       </div>
@@ -129,7 +139,7 @@
           End-to-end ETL on Databricks for an FMCG acquisition: consolidated data from both companies
           into a unified lakehouse. S3 ingestion through <strong>Bronze → Silver → Gold</strong> Medallion
           layers, a reporting-ready Gold layer behind a BI dashboard with natural-language querying via
-          Databricks Genie. Fully orchestrated: scheduled jobs, failure alerts, automated run reporting.
+          Databricks Genie. Fully orchestrated — scheduled jobs, failure alerts, automated run reports.
         </p>
         <a class="project__link mono" href="https://github.com/atharva9631/FMCG-Retail-Acquisition-Lakehouse" target="_blank" rel="noopener">view on github ↗</a>
       </div>
@@ -150,9 +160,9 @@
     </article>
   </section>
 
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <p class="section__kicker mono">///--- 03 / stack ---///</p>
+  <!-- STACK -->
+  <section class="section" id="stack">
+    <p class="section__kicker mono">///--- 03 · stack ---///</p>
     <h2 class="section__title">WHAT I<br>WORK WITH</h2>
 
     <div class="skills">
@@ -164,10 +174,11 @@
         <h4 class="mono">// cloud &amp; data</h4>
         <div class="chips">
           <span>BigQuery</span><span>GCP</span><span>Cloud Run</span><span>Dataproc</span>
-          <span>GCS</span><span>Amazon S3</span><span>Teradata (NOS)</span>
+          <span>GCS</span><span>Amazon S3</span><span>Teradata NOS</span>
           <span>Apache Airflow</span><span>Apache Spark</span><span>Databricks</span>
           <span>Parquet</span><span>ETL/ELT</span><span>CDC</span>
-          <span>SCD 1–6</span><span>Medallion Architecture</span>
+          <span>SCD 1–6</span><span>Metadata-Driven Pipelines</span>
+          <span>Medallion Architecture</span>
           <span>Data Validation</span><span>Warehouse Migration</span>
         </div>
       </div>
@@ -190,35 +201,37 @@
   </section>
 
   <!-- NUMBERS + EDUCATION -->
-  <section class="section section--tint" id="about">
-    <p class="section__kicker mono">///--- 04 / numbers ---///</p>
+  <section class="section" id="about">
+    <p class="section__kicker mono">///--- 04 · numbers ---///</p>
     <h2 class="section__title">THE PROOF<br>IN METRICS</h2>
 
     <div class="stats">
+      <div class="stat reveal"><span class="stat__num">2+</span><span class="stat__label mono">years of data engineering</span></div>
       <div class="stat reveal"><span class="stat__num">350+</span><span class="stat__label mono">pipelines delivered</span></div>
       <div class="stat reveal"><span class="stat__num">6–7 PB</span><span class="stat__label mono">warehouse in scope</span></div>
       <div class="stat reveal"><span class="stat__num">~80%</span><span class="stat__label mono">faster failure detection</span></div>
-      <div class="stat reveal"><span class="stat__num">1 click</span><span class="stat__label mono">releases, not 7–8 people</span></div>
+      <div class="stat reveal"><span class="stat__num">1</span><span class="stat__label mono">click replaces 7–8 people</span></div>
     </div>
 
     <div class="edu reveal">
       <h3>B.E. Computer Science</h3>
-      <p class="edu__meta mono">AISSMS College of Engineering, Pune · Graduated May 2024 · CGPA 8.475/10</p>
+      <p class="edu__meta mono">AISSMS College of Engineering, Pune · May 2024 · CGPA 8.475/10</p>
     </div>
   </section>
 
   <!-- CONTACT -->
   <footer class="contact" id="contact">
-    <p class="section__kicker mono">///--- 05 / contact ---///</p>
+    <p class="section__kicker mono">///--- 05 · contact ---///</p>
     <a class="contact__email" href="mailto:atharva.gokhare44@gmail.com">
       LET'S TALK DATA<span class="mono contact__email-sub"> → atharva.gokhare44@gmail.com</span>
     </a>
     <div class="contact__links mono">
       <a href="https://github.com/atharva9631" target="_blank" rel="noopener">github</a>
       <a href="https://www.linkedin.com/in/atharva-gokhare-b48309132" target="_blank" rel="noopener">linkedin</a>
+      <a href="Atharva_Gokhare_Resume.pdf" download>resume (pdf)</a>
       <a href="tel:+917567441075">+91 75674 41075</a>
     </div>
-    <p class="contact__note mono">pune, india · open to relocate · available immediately</p>
+    <p class="contact__note mono">pune, india · open to relocate · available now</p>
     <div class="contact__foot mono">
       <span>© 2026 atharva gokhare</span>
       <span class="contact__glyph">◆</span>
