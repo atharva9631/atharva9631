@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Atharva Gokhare — Data Engineer</title>
-  <meta name="description" content="Data Engineer with 2+ years of experience — GCP, BigQuery, Airflow, and enterprise warehouse modernization (Teradata→BigQuery, 6–7 PB). Available now.">
+  <meta name="description" content="Data Engineer with 2+ years of experience — GCP, BigQuery, Airflow, and enterprise warehouse modernization (Teradata→BigQuery, 6–7 PB). Immediate joiner.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -31,38 +31,45 @@
 
   <!-- HERO -->
   <section class="hero">
-    <p class="hero__kicker mono">/// data.engineer — 2+ yrs ///</p>
-    <h1 class="hero__title">
-      <span class="t1">ATHARVA</span>
-      <span class="t2">GOKHARE</span>
-    </h1>
-    <p class="hero__sub">
-      I move enterprise data at scale — <strong>Verizon's 6–7 PB Teradata→BigQuery
-      modernization</strong>, <strong>350+ automated pipelines</strong>, and a CI/CD utility
-      that replaced a 7–8 person release team with one click. Failure detection cut by
-      <strong>~80%</strong>. Available now.
-    </p>
+    <div class="hero__content">
+      <p class="hero__kicker mono">/// data.engineer — 2+ yrs ///</p>
+      <h1 class="hero__title">
+        <span class="t1">ATHARVA</span>
+        <span class="t2">GOKHARE</span>
+      </h1>
+      <p class="hero__sub">
+        I move enterprise data at scale — <strong>Verizon's 6–7 PB Teradata→BigQuery
+        modernization</strong> (reverse migration: 350+ automated pipelines), and a CI/CD
+        utility that replaced a 7–8 person release team with one click.
+        Failure detection cut by <strong>~80%</strong>. <span class="highlight">Immediate joiner.</span>
+      </p>
 
-    <div class="terminal" aria-label="terminal panel">
-      <div class="terminal__bar">
-        <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
-        <span class="terminal__title mono">atharva@matrix:~/pipelines</span>
+      <div class="terminal" aria-label="terminal panel">
+        <div class="terminal__bar">
+          <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+          <span class="terminal__title mono">atharva@matrix:~/pipelines</span>
+        </div>
+        <div class="terminal__body mono" id="codeDump">
+          <span class="line"><span class="l-prompt">$</span> whoami <span class="l-fg">→</span> <span class="l-hi">atharva.gokhare · data engineer · 2+ yrs</span></span>
+          <span class="line"><span class="l-fg">#</span> teradata → bigquery · 6–7 pb · scd 1–6 · nos/parquet</span>
+          <span class="line"><span class="l-out">✓</span> dag_generator: 350+ pipelines · auto-built · 1 per table <span class="l-muted">(reverse migration)</span></span>
+          <span class="line"><span class="l-out">✓</span> failure_report: detection −80% <span class="l-amber">[~500–800 dags]</span></span>
+          <span class="line"><span class="l-out">✓</span> cicd: 7–8 people, 10 files/day <span class="l-fg">→</span> <span class="l-hi">1 click</span></span>
+          <span class="line"><span class="l-out">✓</span> genie: "top churn segments" <span class="l-fg">→</span> <span class="l-out2">business insight</span></span>
+          <span class="line"><span class="l-prompt">$</span> status: <span class="l-hi">open to relocate · immediate joiner</span><span class="cursor"></span></span>
+        </div>
       </div>
-      <div class="terminal__body mono" id="codeDump">
-        <span class="line"><span class="l-prompt">$</span> whoami <span class="l-fg">→</span> <span class="l-hi">atharva.gokhare · data engineer · 2+ yrs</span></span>
-        <span class="line"><span class="l-fg">#</span> teradata → bigquery · 6–7 pb · scd 1–6 · nos/parquet</span>
-        <span class="line"><span class="l-out">✓</span> dag_generator: 350+ pipelines · auto-built · 1 per table</span>
-        <span class="line"><span class="l-out">✓</span> failure_report: detection −80% <span class="l-amber">[~500–800 dags]</span></span>
-        <span class="line"><span class="l-out">✓</span> cicd: 7–8 people, 10 files/day <span class="l-fg">→</span> <span class="l-hi">1 click</span></span>
-        <span class="line"><span class="l-out">✓</span> genie: "top churn segments" <span class="l-fg">→</span> <span class="l-out2">insight ready</span></span>
-        <span class="line"><span class="l-prompt">$</span> status: <span class="l-hi">open to relocate · available now</span><span class="cursor"></span></span>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#work">view the work ↓</a>
+        <a class="btn btn--ghost" href="Atharva_Gokhare_Resume.pdf" download>download resume ↓</a>
+        <a class="btn btn--ghost" href="mailto:atharva.gokhare44@gmail.com">get in touch</a>
       </div>
     </div>
 
-    <div class="hero__actions">
-      <a class="btn btn--primary" href="#work">view the work ↓</a>
-      <a class="btn btn--ghost" href="Atharva_Gokhare_Resume.pdf" download>download resume ↓</a>
-      <a class="btn btn--ghost" href="mailto:atharva.gokhare44@gmail.com">get in touch</a>
+    <!-- RIGHT SIDE: Interactive data visualization -->
+    <div class="hero__visual" aria-hidden="true">
+      <canvas id="dataViz"></canvas>
     </div>
   </section>
 
@@ -86,7 +93,7 @@
           <div>
             <h3 class="job__title">Data Engineer</h3>
             <p class="job__company">Onix – Datametica Birds</p>
-            <p class="job__client mono">client: Verizon · EDW modernization program · 3–4 person pod</p>
+            <p class="job__client mono">client: Verizon · EDW modernization program (200+ engineers) · primary engineer on 3–4 person pod</p>
           </div>
           <div class="job__meta mono"><span>Pune · Sep 2024 — Oct 2026</span></div>
         </div>
@@ -96,7 +103,7 @@
           user-group sign-off.
         </p>
         <ul class="job__points">
-          <li>Delivered <strong>350+ automated BigQuery→Teradata reverse-migration pipelines</strong> — one per table, written with Teradata NOS and Parquet.</li>
+          <li>Delivered <strong>350+ automated BigQuery→Teradata reverse-migration pipelines</strong> — one per table, written with Teradata NOS and Parquet. (This was just the reverse migration part of a 6–7 PB program with 200+ people.)</li>
           <li>Built a <strong>metadata-driven Airflow DAG generator</strong> in Python — reads source/target table details from a metadata table, writes framework JSON configs to GCS, and dynamically generates one DAG per table. No more manual pipeline coding.</li>
           <li>Engineered a <strong>Parquet-based historical data load framework</strong>, replacing manual ad-hoc Teradata→BigQuery migrations across the whole legacy scope.</li>
           <li>Built <strong>scalable ELT pipelines</strong> with Apache Airflow DAGs and Cloud Run Functions to orchestrate legacy enterprise data onto GCP.</li>
@@ -120,13 +127,13 @@
         <h3>CI/CD Pipeline Automation Utility</h3>
         <p class="project__stack mono">python · json · gcs · bigquery · apache airflow · git · jenkins</p>
         <p>
-          Built and deployed a solo CI/CD utility that replaced a manual release process run by a
+          Built and deployed a CI/CD utility (inside client VDI) that replaced a manual release process run by a
           7–8 person team (~10 files per person per day) with a <strong>one-click deployment</strong>
           for BigQuery SQL and Airflow DAGs in a Fraud Analytics environment. Mapped legacy SSIS SQL
           to BigQuery SQL, linked deployments to Jira tickets and GCS paths through a hybrid mapping
           engine, and auto-generated Jira bulk-update CSVs and JSON deployment payloads.
         </p>
-        <a class="project__link mono" href="https://github.com/atharva9631" target="_blank" rel="noopener">view on github ↗</a>
+        <p class="project__note mono">* Deployed inside client VDI — not publicly hosted.</p>
       </div>
     </article>
 
@@ -231,7 +238,7 @@
       <a href="Atharva_Gokhare_Resume.pdf" download>resume (pdf)</a>
       <a href="tel:+917567441075">+91 75674 41075</a>
     </div>
-    <p class="contact__note mono">pune, india · open to relocate · available now</p>
+    <p class="contact__note mono">pune, india · open to relocate · immediate joiner</p>
     <div class="contact__foot mono">
       <span>© 2026 atharva gokhare</span>
       <span class="contact__glyph">◆</span>
