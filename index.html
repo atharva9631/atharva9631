@@ -15,6 +15,9 @@
   <canvas id="matrix" aria-hidden="true"></canvas>
   <div class="fx" aria-hidden="true"></div>
 
+  <!-- Persistent right-side visual -->
+  <canvas id="sideViz" aria-hidden="true"></canvas>
+
   <!-- NAV -->
   <header class="nav" id="top">
     <a class="nav__logo mono" href="#top"><span class="caret">▮</span> atharva.gokhare</a>
@@ -62,15 +65,13 @@
 
       <div class="hero__actions">
         <a class="btn btn--primary" href="#work">view the work ↓</a>
-        <a class="btn btn--ghost" href="Atharva_Gokhare_Resume.pdf" download>download resume ↓</a>
+        <a class="btn btn--ghost" href="Atharva_Gokhare_Data_Engineer_Resume.pdf" download>download resume ↓</a>
         <a class="btn btn--ghost" href="mailto:atharva.gokhare44@gmail.com">get in touch</a>
       </div>
     </div>
 
-    <!-- RIGHT SIDE: Interactive data visualization -->
-    <div class="hero__visual" aria-hidden="true">
-      <canvas id="dataViz"></canvas>
-    </div>
+    <!-- RIGHT SIDE: interactive visual now lives in the persistent side canvas -->
+    <div class="hero__visual-gap" aria-hidden="true"></div>
   </section>
 
   <!-- SKILLS MARQUEE -->
@@ -235,7 +236,7 @@
     <div class="contact__links mono">
       <a href="https://github.com/atharva9631" target="_blank" rel="noopener">github</a>
       <a href="https://www.linkedin.com/in/atharva-gokhare-b48309132" target="_blank" rel="noopener">linkedin</a>
-      <a href="Atharva_Gokhare_Resume.pdf" download>resume (pdf)</a>
+      <a href="Atharva_Gokhare_Data_Engineer_Resume.pdf" download>resume (pdf)</a>
       <a href="tel:+917567441075">+91 75674 41075</a>
     </div>
     <p class="contact__note mono">pune, india · open to relocate · immediate joiner</p>

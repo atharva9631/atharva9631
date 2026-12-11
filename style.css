@@ -156,11 +156,12 @@ main, .hero, .marquee, .section, .contact { position: relative; z-index: 2; }
 /* ---------- HERO ---------- */
 .hero {
   min-height: 100svh;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
   padding: 8.5rem var(--pad-x) 4.5rem;
+  max-width: 58%;
 }
 
 .hero__content {
@@ -310,26 +311,19 @@ main, .hero, .marquee, .section, .contact { position: relative; z-index: 2; }
 }
 .btn--ghost:hover { border-color: var(--neon); color: var(--neon); box-shadow: 0 0 20px var(--neon-faint); }
 
-/* ---------- RIGHT SIDE VISUAL ---------- */
-.hero__visual {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: 500px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  animation: fadeIn 1.2s ease 0.4s forwards;
-  opacity: 0;
+/* ---------- RIGHT SIDE VISUAL (persistent, full page) ---------- */
+#sideViz {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 42%;
+  height: 100vh;
+  z-index: 1;
+  pointer-events: none;
 }
 
-#dataViz {
-  width: 100%;
-  height: 100%;
-  max-height: 85vh;
-  min-height: 500px;
-  border-radius: 16px;
-  opacity: 0.95;
+.hero__visual-gap {
+  display: none;
 }
 
 /* ---------- MARQUEE ---------- */
@@ -359,6 +353,7 @@ main, .hero, .marquee, .section, .contact { position: relative; z-index: 2; }
 .section {
   padding: clamp(5rem, 9vw, 8rem) var(--pad-x);
   border-top: 1px solid var(--line);
+  max-width: 58%;
 }
 .section__kicker {
   color: var(--neon);
@@ -717,15 +712,13 @@ main, .hero, .marquee, .section, .contact { position: relative; z-index: 2; }
 
 /* ---------- MOBILE ---------- */
 @media (max-width: 900px) {
+  #sideViz { display: none; }
+  .hero, .section {
+    max-width: 100%;
+  }
   .hero {
-    grid-template-columns: 1fr;
     min-height: auto;
     padding-top: 7rem;
-  }
-  .hero__visual {
-    order: -1;
-    height: 50vh;
-    min-height: 350px;
   }
 }
 

@@ -105,8 +105,8 @@ if (dump && !reduceMotion) {
   });
 }
 
-// ---------- Interactive data visualization (right-side) ----------
-const vizCanvas = document.getElementById('dataViz');
+// ---------- Persistent right-side data visualization ----------
+const vizCanvas = document.getElementById('sideViz');
 if (vizCanvas && !reduceMotion) {
   const vctx = vizCanvas.getContext('2d');
   let vizWidth, vizHeight;
